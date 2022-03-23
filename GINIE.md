@@ -34,3 +34,5 @@ Then a 8-bit byte is used for tagging and after the tag it expects a value.
 255 (or 0) = The end, stop reading. (EOF should have the same effect, however using 255 or 0 is the safer way to go. 255 is default).
 
 A string in GINIE byte code is saved as first a 64bit unsigned integer for the string's length and next all the characters (stored as 8-bit bytes each. NON-ASCII codes strongly NOT recommended to use). Please note, GINIE does NOT use a null-character to terminate the string, and only contains exactly the same amount of bytes stated in the 64bit uint and not a single byte more.
+
+One final note, all multi-byte integers are LITTLE ENDIAN.
