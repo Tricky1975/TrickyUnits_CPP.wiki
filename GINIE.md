@@ -13,6 +13,12 @@ b=Bye
    b
    c
 *end
+[cat2]
+c = Hoi
+d = Tot ziens
+[cat3]
+e = Salut
+f = Au revoir
 ~~~
 Basically GINIE uses uses categories and simple variables to be defined. The list feature allows you to list things up.
 Actually not much to explain about. What should be noticed is that GINIE doesn't care about upper and lower case so "A=Hello"  and "a=Hello" will be deemed the same, and the same goes for list names and category names.
