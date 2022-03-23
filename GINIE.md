@@ -23,6 +23,8 @@ f = Au revoir
 Basically GINIE uses uses categories and simple variables to be defined. The list feature allows you to list things up.
 Actually not much to explain about. What should be noticed is that GINIE doesn't care about upper and lower case so "A=Hello"  and "a=Hello" will be deemed the same, and the same goes for list names and category names.
 
+Important to note, GINIE only supports ASCII characters, and BOM will likely have even more crazy effects.
+
 The bytecode GINIE can generate is a tag based format
 The first 6 bytes should contain GENIE and then the escape code (hex 1b).
 Then a 8-bit byte is used for tagging and after the tag it expects a value.
